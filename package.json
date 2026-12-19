@@ -12,7 +12,7 @@
     "test_action": "testConfig"
   },
   "dependencies": {
-    "zwave-js": "^15.31.1"
+    "zwave-js": "^15.34.1"
   },
   "repository": {
     "type": "git",
