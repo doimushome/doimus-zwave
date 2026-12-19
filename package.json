@@ -1,0 +1,23 @@
+{
+  "name": "doimus-zwave",
+  "version": "0.1.0",
+  "description": "Doimus plugin for Z-Wave devices via Z-Wave JS USB controller",
+  "license": "MIT",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "doimus": {
+    "type": "native",
+    "test_action": "testConfig"
+  },
+  "dependencies": {
+    "zwave-js": "^15.31.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/doimushome/doimus-zwave.git"
+  },
+  "bugs": "https://github.com/doimushome/doimus-zwave/issues",
+  "homepage": "https://github.com/doimushome/doimus-zwave#readme"
+}

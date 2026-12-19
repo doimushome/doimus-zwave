@@ -1,0 +1,19 @@
+{
+  "schema": {
+    "serialPort": {
+      "type": "string",
+      "title": "Z-Wave USB Stick Port",
+      "placeholder": "/dev/ttyACM0",
+      "advanced": true,
+      "description": "Leave empty to auto-detect the Z-Wave USB controller."
+    },
+    "networkKey": {
+      "type": "string",
+      "title": "S2 Network Key (16 bytes, 32 hex)",
+      "format": "password",
+      "placeholder": "223322332233223322223322332233",
+      "advanced": true,
+      "description": "Auto-generated on first run; set only to reuse an existing key."
+    }
+  }
+}
