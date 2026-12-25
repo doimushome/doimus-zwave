@@ -287,8 +287,7 @@ function buildDescriptor(type, state) {
       rows.push({ type: "value", key: "temperature", label: "Temperature", unit: "celsius" });
     if (state.humidity !== undefined)
       rows.push({ type: "value", key: "humidity", label: "Humidity", format: "percent" });
-    if (state.illuminance !== undefined)
-      rows.push({ type: "value", key: "illuminance", label: "Illuminance", unit: "lux" });
+    rows.push({ type: "value", key: "illuminance", label: "Illuminance", unit: "lux" });
     if (state.battery !== undefined)
       rows.push({ type: "value", key: "battery", label: "Battery", unit: "%" });
     return { ui: { sections: [{ title: "Sensor", rows }] } };
